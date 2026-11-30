@@ -1,0 +1,6 @@
+# Runtime
+pandas>=1.5
+numpy>=1.23
+
+# Tests only
+pytest>=7.0

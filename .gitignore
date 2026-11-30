@@ -1,0 +1,27 @@
+# The data pack is private and must never be committed.
+ridgeline_data_pack/
+ridgeline_data_pack*/
+*.zip
+data/
+gps/
+stations.csv
+maintenance_log.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Scratch
+.DS_Store
+.ipynb_checkpoints/
+*.log
+tmp/
+scratch/
+
+# ArchitectIQ graph cache
+.architectiq/
